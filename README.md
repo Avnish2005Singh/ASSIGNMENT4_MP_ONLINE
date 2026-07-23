@@ -103,7 +103,7 @@ Breast-Cancer-Classification-KNN/
 ### Clone the Repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_LINK
+git clone https://github.com/Avnish2005Singh/ASSIGNMENT4_MP_ONLINE.git
 ```
 
 ### Move into the Project Directory
